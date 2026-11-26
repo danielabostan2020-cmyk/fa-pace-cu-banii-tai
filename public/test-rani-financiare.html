@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script>
 /** @license
  *
@@ -417,28 +417,35 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 
 </script>
 <style>
+  /* Brandul nou (paleta din 2026-10-07, aplicată aici pe 2026-11-26): fildeș–șampanie, ciocolată pe titluri
+     și butoane, auriu doar pe litere și linii, Cormorant Garamond + Poppins. Numele vechi ale variabilelor
+     rămân (le folosesc scriptul și stilurile inline), doar valorile s-au schimbat. Textul e neatins. */
   :root {
-    --navy: #1A1035;
-    --navy-light: #2D1F5E;
-    --terracotta: #C9763F;
-    --emerald: #1F6F54;
-    --bronze: #C9A84C;
-    --cream: #F9F5F0;
-    --cream-warm: #FFF9F2;
-    --lavender: #EAE6F3;
-    --ink: #2A2435;
-    --ink-soft: #5A5468;
+    --navy: #3E3226;          /* Dark Brown — titluri, text, butoane */
+    --navy-light: #EFE3CF;    /* șampanie — fundalul iconițelor */
+    --terracotta: #8A6A4F;    /* Warm Brown — etichete mici */
+    --emerald: #6E4A26;       /* bronz închis — textul de vindecare, bifele */
+    --bronze: #A8814F;        /* bronz — linii și contururi */
+    --cream: #FAF6EE;         /* Ivory Cream */
+    --cream-warm: #FFFDF8;
+    --lavender: #F4EBDD;      /* bej deschis — casetele evidențiate */
+    --ink: #3E3226;
+    --ink-soft: #6B5A4A;
     --white: #FFFFFF;
-    --red-active: #B3492E;
-    --orange-mod: #C9763F;
-    --yellow-lat: #C9A84C;
-    --green-weak: #1F6F54;
+    --fildes: #FAF6EE;
+    --sampanie: #EFE3CF;
+    --auriu-satin: linear-gradient(115deg,#6B4C2A 0%,#9C7442 30%,#C9A46A 50%,#94703F 70%,#6B4C2A 100%);
+    /* Scala intensității: de la ciocolată (foarte activă) la gri-albastru (slabă) */
+    --red-active: #3E3226;
+    --orange-mod: #8A6A4F;
+    --yellow-lat: #A8814F;
+    --green-weak: #566375;
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
   body {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Poppins', Helvetica, Arial, sans-serif;
     background: var(--cream);
     color: var(--ink);
     line-height: 1.6;
@@ -446,7 +453,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   }
 
   h1, h2, h3, .serif {
-    font-family: 'Libre Baskerville', serif;
+    font-family: 'Cormorant Garamond', Georgia, serif;
   }
 
   .wrap {
@@ -485,8 +492,8 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     border-radius: 16px;
     padding: 32px;
     margin-bottom: 24px;
-    box-shadow: 0 1px 3px rgba(26,16,53,0.06), 0 1px 2px rgba(26,16,53,0.08);
-    border: 1px solid rgba(26,16,53,0.06);
+    box-shadow: 0 1px 3px rgba(62,50,38,0.06), 0 1px 2px rgba(62,50,38,0.08);
+    border: 1px solid rgba(62,50,38,0.06);
   }
 
   .card h2 {
@@ -542,7 +549,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   }
 
   .btn {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Poppins', Helvetica, Arial, sans-serif;
     font-weight: 600;
     border: none;
     border-radius: 10px;
@@ -557,7 +564,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     color: var(--navy);
     padding: 16px 32px;
   }
-  .btn-primary:hover { box-shadow: 0 4px 14px rgba(201,168,76,0.4); }
+  .btn-primary:hover { box-shadow: 0 4px 14px rgba(168,129,79,0.4); }
   .btn-primary:disabled {
     opacity: 0.4;
     cursor: not-allowed;
@@ -567,7 +574,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   .btn-outline {
     background: transparent;
     color: var(--navy);
-    border: 1.5px solid rgba(26,16,53,0.2);
+    border: 1.5px solid rgba(62,50,38,0.2);
     padding: 14px 28px;
   }
   .btn-outline:hover { border-color: var(--navy); }
@@ -589,7 +596,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   .progress-track {
     width: 100%;
     height: 6px;
-    background: rgba(26,16,53,0.08);
+    background: rgba(62,50,38,0.08);
     border-radius: 99px;
     overflow: hidden;
     margin-bottom: 28px;
@@ -650,7 +657,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   .score-btn {
     height: 52px;
     border-radius: 10px;
-    border: 1.5px solid rgba(26,16,53,0.15);
+    border: 1.5px solid rgba(62,50,38,0.15);
     background: var(--white);
     color: var(--navy);
     font-weight: 700;
@@ -730,7 +737,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     justify-content: space-between;
     gap: 16px;
     padding: 18px;
-    border: 1px solid rgba(26,16,53,0.08);
+    border: 1px solid rgba(62,50,38,0.08);
     border-radius: 12px;
     margin-bottom: 12px;
   }
@@ -856,7 +863,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   }
   .prosper-box {
     background: var(--cream-warm);
-    border: 1px solid rgba(201,168,76,0.45);
+    border: 1px solid rgba(168,129,79,0.45);
     border-radius: 12px;
     padding: 24px;
     margin-top: 20px;
@@ -919,7 +926,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     font-size: 26px;
     color: var(--navy);
     margin-bottom: 12px;
-    font-family: 'Libre Baskerville', serif;
+    font-family: 'Cormorant Garamond', Georgia, serif;
   }
   .email-screen p {
     color: var(--ink-soft);
@@ -942,10 +949,10 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     text-transform: uppercase;
   }
   .email-form input {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Poppins', Helvetica, Arial, sans-serif;
     width: 100%;
     padding: 14px 16px;
-    border: 1.5px solid rgba(26,16,53,0.15);
+    border: 1.5px solid rgba(62,50,38,0.15);
     border-radius: 10px;
     font-size: 16px;
     color: var(--navy);
@@ -1006,6 +1013,72 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     text-underline-offset: 3px;
   }
   .skip-link:hover { color: var(--navy); }
+
+  /* ===== BRANDUL NOU — ajustări peste stilurile de mai sus ===== */
+  body {
+    background: linear-gradient(180deg,#FBF7F0 0%,var(--sampanie) 100%) fixed;
+    background-color: var(--fildes);
+    font-weight: 400;
+    line-height: 1.7;
+  }
+  h1, h2, h3, .serif { font-weight: 500; letter-spacing: -0.01em; color: var(--navy); }
+  .hero .eyebrow {
+    font-weight: 500; letter-spacing: 0.14em; color: #6E4A26;
+    padding-bottom: 12px; border-bottom: 1px solid transparent;
+    border-image: linear-gradient(90deg,rgba(168,129,79,.06),rgba(168,129,79,.7),rgba(168,129,79,.06)) 1;
+  }
+  .hero h1 { font-size: clamp(34px, 5.6vw, 52px); line-height: 1.12; }
+  .hero .sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 24px; color: var(--terracotta); }
+  .card {
+    background: rgba(255,253,248,.86);
+    border: 1px solid rgba(168,129,79,.22);
+    border-radius: 28px;
+    box-shadow: 0 24px 60px -40px rgba(62,50,38,.45);
+  }
+  .card h2 { font-size: 27px; line-height: 1.25; }
+  .card > h3 { font-family: 'Poppins', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--terracotta); }
+  .callout { border-left: 2px solid var(--bronze); border-radius: 14px; }
+  .callout p { font-weight: 500; }
+  .btn { font-weight: 500; border-radius: 999px; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; }
+  .btn-primary {
+    background: var(--navy); color: var(--fildes);
+    box-shadow: inset 0 0 0 1px rgba(230,207,162,.35);
+    transition: background .25s, transform .25s, box-shadow .25s;
+  }
+  .btn-primary:hover:not(:disabled) { background: var(--terracotta); box-shadow: inset 0 0 0 1px rgba(230,207,162,.5), 0 14px 30px -16px rgba(62,50,38,.6); }
+  .btn-outline { border-color: rgba(62,50,38,.28); }
+  .progress-fill { background: var(--auriu-satin); }
+  .wound-emoji { border-radius: 50%; background: var(--sampanie); }
+  .wound-header h2 { font-size: 24px; }
+  .q-label { font-weight: 500; letter-spacing: .12em; }
+  .card .q-text { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 27px; font-weight: 500; line-height: 1.3; color: var(--navy); margin-bottom: 24px; }
+  .score-btn { font-family: 'Poppins', Helvetica, Arial, sans-serif; border-radius: 16px; border-color: rgba(168,129,79,.32); background: #FFFDF8; font-weight: 500; }
+  .score-btn.selected { background: var(--navy); border-color: var(--navy); color: var(--fildes); }
+  .scale-badge { font-weight: 500; }
+  .check-icon { background: var(--navy); color: #E6CFA2; }
+  .results-head h1 { font-size: 42px; }
+  .legend-badge, .score-row-badge { font-weight: 500; letter-spacing: .02em; }
+  .score-row { border-color: rgba(168,129,79,.22); border-radius: 18px; background: #FFFDF8; }
+  .score-row-num { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 30px; font-weight: 600; }
+  .dominant-block { border-left: 2px solid var(--bronze); }
+  .dominant-head h3 { font-size: 22px; }
+  .pts-badge { background: var(--sampanie); color: #6E4A26; font-weight: 500; }
+  .healing-text { font-weight: 500; }
+  .whatsapp-box { background: var(--navy); border-radius: 22px; }
+  .whatsapp-box p { color: var(--fildes); }
+  .wa-btn { background: var(--fildes); color: var(--navy); border-radius: 999px; font-weight: 500; }
+  .wa-list li { color: rgba(250,246,238,.85); }
+  .prosper-box { background: #FFFDF8; border-color: rgba(168,129,79,.35); border-radius: 22px; }
+  .prosper-label { color: #6E4A26; font-weight: 500; }
+  .prosper-box h3 { font-size: 24px; }
+  .prosper-price { font-weight: 600; }
+  .prosper-btn { background: var(--navy); color: var(--fildes); border-radius: 999px; font-weight: 500; transition: background .25s; }
+  .prosper-btn:hover { background: var(--terracotta); }
+  .email-icon { background: var(--sampanie); }
+  .email-screen h2 { font-size: 32px; }
+  .email-form label { font-weight: 500; letter-spacing: .1em; }
+  .email-form input { border-color: rgba(168,129,79,.35); border-radius: 999px; padding: 14px 20px; background: #FFFDF8; }
+  .email-form input:focus { border-color: var(--navy); }
 
   @media (max-width: 540px) {
     .wrap { padding: 32px 16px 60px; }
@@ -1578,11 +1651,11 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     const maxWidth = pageWidth - marginX * 2;
     let y = 20;
 
-    const navy = [26, 16, 53];
-    const terracotta = [201, 118, 63];
-    const bronze = [201, 168, 76];
-    const inkSoft = [90, 84, 104];
-    const emerald = [31, 111, 84];
+    const navy = [62, 50, 38];
+    const terracotta = [138, 106, 79];
+    const bronze = [212, 164, 90];
+    const inkSoft = [107, 90, 74];
+    const emerald = [110, 74, 38];
 
     function checkPageBreak(neededSpace) {
       if (y + neededSpace > 285) {
@@ -1680,7 +1753,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
     // Footer / CTA
     checkPageBreak(40);
     y += 4;
-    doc.setFillColor(249, 245, 240);
+    doc.setFillColor(239, 227, 207);
     doc.roundedRect(marginX, y, maxWidth, 32, 2, 2, 'F');
     y += 8;
     addWrappedText('De aceea te aștept în Clubul Bani & Bucurie.', marginX + 5, 11, navy, 'bold', 5.5, maxWidth - 10);
@@ -1710,7 +1783,7 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
   }
 
   // Formularul „Test Rănile Financiare — pagina de pe site” din lista Newsman „Test Rănile Financiare” (17763).
-  // Lista are automatizarea testului (5 emailuri), care la final adaugă abonata în „Scrisorile Danielei” (16541).
+  // Lista are automatizarea testului (5 emailuri), care la final adaugă abonata în „Prosper Inside” (16541).
   const NEWSMAN_JSONP_URL = 'https://nl.danielabostan.ro/subscribejsonp/17763/6ad618971fbbbfce31ab4862/f99d702a3262e2b9dbe1e89a873803e8';
 
   function subscribeToNewsman(email, name) {
