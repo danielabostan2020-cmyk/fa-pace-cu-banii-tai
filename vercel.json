@@ -70,33 +70,38 @@
     },
     {
       "source": "/lista-de-asteptare",
-      "destination": "/lista-de-asteptare.html",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/lista-de-asteptare.html",
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/lista-de-asteptare.html.",
-      "destination": "/lista-de-asteptare.html",
-      "permanent": true
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/lista-de-interes",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/lista-de-interes.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/lista-de-interes.html.",
+      "destination": "/",
+      "permanent": false
     },
     {
       "source": "/chestionar",
       "destination": "https://docs.google.com/forms/d/e/1FAIpQLSf_e7GX5ZJNXLONPqGzNPrbNRSvnFyaWJ_hmx9mrZX-oXckuw/viewform",
       "permanent": false
-    },
-    {
-      "source": "/lista-de-interes",
-      "destination": "/lista-de-asteptare.html",
-      "permanent": true
-    },
-    {
-      "source": "/lista-de-interes.html",
-      "destination": "/lista-de-asteptare.html",
-      "permanent": true
-    },
-    {
-      "source": "/lista-de-interes.html.",
-      "destination": "/lista-de-asteptare.html",
-      "permanent": true
     }
   ]
 }
