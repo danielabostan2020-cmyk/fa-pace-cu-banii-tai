@@ -1,8 +1,7 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
-
-const STRIPE_MONTHLY = 'https://buy.stripe.com/cNi8wQ5EW5Nk2td9pK6Vq05'
+import { BUTON_LISTA, LINK_LUNAR, MEMBERSHIP_DESCHIS } from './membershipConfig'
 
 export default function StickyCta() {
   const ref = useRef<HTMLDivElement>(null)
@@ -35,7 +34,7 @@ export default function StickyCta() {
 
   return (
     <div id="sticky-cta" ref={ref}>
-      <a href={STRIPE_MONTHLY}>Vreau să încep, 197 RON / lună</a>
+      <a href={LINK_LUNAR}>{MEMBERSHIP_DESCHIS ? 'Vreau să încep, 197 RON / lună' : BUTON_LISTA}</a>
     </div>
   )
 }

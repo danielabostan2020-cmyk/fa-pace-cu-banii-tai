@@ -1,7 +1,5 @@
 import FadeIn from './FadeIn'
-
-const STRIPE_MONTHLY = 'https://buy.stripe.com/cNi8wQ5EW5Nk2td9pK6Vq05'
-const STRIPE_ANNUAL  = 'https://buy.stripe.com/6oU14o6J05Nk0l5gSc6Vq06'
+import { BUTON_LISTA, LINK_ANUAL, LINK_LUNAR, MEMBERSHIP_DESCHIS, NOTA_INCHIS } from './membershipConfig'
 
 const featuresMonthly = [
   'Modulul lunii',
@@ -42,15 +40,17 @@ export default function Preturi() {
               {featuresMonthly.map((f) => <li key={f}>{f}</li>)}
             </ul>
             <a
-              href={STRIPE_MONTHLY}
+              href={LINK_LUNAR}
               className="btn btn-gold"
               style={{ display: 'block', textAlign: 'center', width: '100%' }}
             >
-              Vreau să încep, 197 RON / lună
+              {MEMBERSHIP_DESCHIS ? 'Vreau să încep, 197 RON / lună' : BUTON_LISTA}
             </a>
-            <p className="pricing-note-small">Poți renunța după un modul. Nu ești obligată să continui.</p>
+            <p className="pricing-note-small">
+              {MEMBERSHIP_DESCHIS ? 'Poți renunța după un modul. Nu ești obligată să continui.' : NOTA_INCHIS}
+            </p>
             <p className="pricing-note-small" style={{ marginTop: '8px' }}>
-              Garanție 14 zile. Rambursare completă, fără condiții.
+              {MEMBERSHIP_DESCHIS ? 'Garanție 14 zile. Rambursare completă, fără condiții.' : null}
             </p>
           </FadeIn>
 
@@ -69,14 +69,14 @@ export default function Preturi() {
               {featuresAnnual.map((f) => <li key={f}>{f}</li>)}
             </ul>
             <a
-              href={STRIPE_ANNUAL}
+              href={LINK_ANUAL}
               className="btn btn-gold"
               style={{ display: 'block', textAlign: 'center', width: '100%' }}
             >
-              Aleg parcursul complet, 1.970 RON / an
+              {MEMBERSHIP_DESCHIS ? 'Aleg parcursul complet, 1.970 RON / an' : BUTON_LISTA}
             </a>
             <p className="pricing-note-small" style={{ marginTop: '14px' }}>
-              Garanție 14 zile. Rambursare completă, fără condiții.
+              {MEMBERSHIP_DESCHIS ? 'Garanție 14 zile. Rambursare completă, fără condiții.' : NOTA_INCHIS}
             </p>
           </FadeIn>
         </div>

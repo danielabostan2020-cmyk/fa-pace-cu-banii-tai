@@ -1,7 +1,5 @@
 import FadeIn from './FadeIn'
-
-const STRIPE_MONTHLY = 'https://buy.stripe.com/cNi8wQ5EW5Nk2td9pK6Vq05'
-const STRIPE_ANNUAL  = 'https://buy.stripe.com/6oU14o6J05Nk0l5gSc6Vq06'
+import { BUTON_LISTA, LINK_ANUAL, LINK_LUNAR, MEMBERSHIP_DESCHIS, NOTA_INCHIS } from './membershipConfig'
 
 export default function CePrimesti() {
   return (
@@ -34,16 +32,18 @@ export default function CePrimesti() {
         </FadeIn>
 
         <FadeIn className="cta-group" style={{ marginTop: '40px' }}>
-          <a href={STRIPE_MONTHLY} className="btn btn-gold">
-            Vreau să încep, 197 RON / lună
+          <a href={LINK_LUNAR} className="btn btn-gold">
+            {MEMBERSHIP_DESCHIS ? 'Vreau să încep, 197 RON / lună' : BUTON_LISTA}
           </a>
-          <a href={STRIPE_ANNUAL} className="btn btn-outline-gold">
-            Aleg parcursul complet, 1.970 RON / an
-          </a>
+          {MEMBERSHIP_DESCHIS && (
+            <a href={LINK_ANUAL} className="btn btn-outline-gold">
+              Aleg parcursul complet, 1.970 RON / an
+            </a>
+          )}
         </FadeIn>
 
         <FadeIn as="p" className="guarantee-note dark">
-          Garanție 14 zile. Rambursare completă, fără condiții.
+          {MEMBERSHIP_DESCHIS ? 'Garanție 14 zile. Rambursare completă, fără condiții.' : NOTA_INCHIS}
         </FadeIn>
       </div>
     </section>

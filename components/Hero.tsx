@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import FadeIn from './FadeIn'
-
-const STRIPE_MONTHLY = 'https://buy.stripe.com/cNi8wQ5EW5Nk2td9pK6Vq05'
+import { BUTON_LISTA, LINK_LUNAR, MEMBERSHIP_DESCHIS, NOTA_INCHIS } from './membershipConfig'
 
 export default function Hero() {
   return (
@@ -31,13 +30,13 @@ export default function Hero() {
             </FadeIn>
 
             <FadeIn delay={3} className="cta-group">
-              <a href={STRIPE_MONTHLY} className="btn btn-gold">
-                Vreau să încep transformarea
+              <a href={LINK_LUNAR} className="btn btn-gold">
+                {MEMBERSHIP_DESCHIS ? 'Vreau să încep transformarea' : BUTON_LISTA}
               </a>
             </FadeIn>
 
             <FadeIn as="p" delay={3} className="guarantee-note">
-              Garanție 14 zile. Rambursare completă, fără condiții.
+              {MEMBERSHIP_DESCHIS ? 'Garanție 14 zile. Rambursare completă, fără condiții.' : NOTA_INCHIS}
             </FadeIn>
           </div>
 
