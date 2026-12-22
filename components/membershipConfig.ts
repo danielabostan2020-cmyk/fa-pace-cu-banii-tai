@@ -4,7 +4,7 @@
  * true  = porți deschise: butoanele duc la plată, în Stripe.
  * Linkurile Stripe se activează/dezactivează separat, în Stripe. Se refolosesc aceleași linkuri.
  */
-export const MEMBERSHIP_DESCHIS: boolean = false
+export const MEMBERSHIP_DESCHIS: boolean = true
 
 const STRIPE_MONTHLY = 'https://buy.stripe.com/cNi8wQ5EW5Nk2td9pK6Vq05'
 const STRIPE_ANNUAL = 'https://buy.stripe.com/6oU14o6J05Nk0l5gSc6Vq06'
