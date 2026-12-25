@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mulțumesc · Varianta VIP · Cine aleg să devin? · Daniela Bostan</title>
+<!-- Pagina pe care ajunge cumpărătoarea după plata VIP (redirect din linkul Stripe buy.stripe.com/fZu9AU2sKa3A5Fp8lG6Vq0g). Nu se indexează. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#FAF6EE; --beige:#EADCCD; --sand:#D8BFA7; --brown:#8A6A4F; --gold:#D4A45A; --gold-line:#A8814F;
+    --ink:#3E3226; --slate:#566375; --card:#FFFDF8; --cta:#5A3B30; --cta-hover:#6E4A3C;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:'Poppins',system-ui,sans-serif; background:var(--ivory); color:var(--ink); }
+  .wrap{ max-width:680px; margin:0 auto; padding:0 22px; }
+  h1,h2,h3{ font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; color:var(--ink); margin:0; }
+  p{ font-size:16px; line-height:1.75; margin:0 0 14px; }
+  a{ color:var(--brown); }
+
+  .hero{ padding:72px 0 40px; text-align:center; }
+  .check{ width:64px; height:64px; margin:0 auto 22px; }
+  .confirm{ font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:20px; color:var(--brown); margin:0 0 8px; }
+  h1{ font-size:clamp(36px,6vw,52px); line-height:1.08; margin:0 0 18px; text-wrap:balance; }
+  .lede{ font-size:18px; line-height:1.6; color:var(--slate); max-width:560px; margin:0 auto; }
+
+  /* Pașii: o succesiune reală, de aceea au numere, legate de un fir auriu */
+  .steps{ padding:24px 0 40px; }
+  main{ padding:10px 0 44px; }
+  .step{ position:relative; padding:0 0 38px 64px; }
+  .step::before{ content:''; position:absolute; left:21px; top:46px; bottom:4px; width:1px; background:linear-gradient(180deg,var(--gold-line),rgba(168,129,79,.15)); }
+  .step:last-child::before{ display:none; }
+  .nr{ position:absolute; left:0; top:0; width:43px; height:43px; border-radius:50%; border:1px solid var(--gold-line);
+       background:var(--card); color:var(--gold-line); font-family:'Cormorant Garamond',Georgia,serif; font-size:24px;
+       display:flex; align-items:center; justify-content:center; font-variant-numeric:lining-nums; }
+  .step h2{ font-size:27px; line-height:1.2; margin:4px 0 10px; }
+  .step p{ color:var(--ink); }
+  .when{ font-size:15px; font-weight:500; color:var(--brown); margin:0 0 12px; }
+
+  .note{ background:var(--card); border-left:3px solid var(--gold); border-radius:10px; padding:16px 20px; margin:14px 0 18px; }
+  .note p{ font-size:15px; margin:0; }
+
+  .btn{ display:inline-block; padding:15px 28px; font:600 16px 'Poppins',sans-serif; border-radius:10px; background:var(--cta);
+        color:#fff; text-decoration:none; box-shadow:0 10px 24px -12px rgba(67,44,37,.7); transition:background .2s ease; }
+  .btn:hover{ background:var(--cta-hover); }
+  .btn:focus-visible, .btn-line:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+  .btn-line{ display:inline-block; padding:13px 24px; font:500 15px 'Poppins',sans-serif; border-radius:10px; border:1.5px solid var(--gold-line);
+             color:var(--ink); background:transparent; text-decoration:none; }
+  .btn-line:hover{ background:rgba(212,164,90,.12); }
+
+  .row{ display:flex; gap:10px; flex-wrap:wrap; margin-bottom:10px; }
+  .row input{ flex:1 1 200px; padding:13px 14px; font:15px 'Poppins',sans-serif; border:1px solid var(--sand); border-radius:10px; background:#fff; color:var(--ink); }
+  .gdpr{ display:flex; gap:10px; align-items:flex-start; font-size:13px; line-height:1.55; color:var(--slate); margin:4px 0 14px; }
+  .gdpr input{ margin-top:3px; }
+  .note .btn{ border:0; cursor:pointer; }
+  .status{ font-size:14px; color:#9B3B2E; margin:10px 0 0; }
+  .help{ background:var(--card); border-top:1px solid var(--beige); padding:44px 0 56px; text-align:center; }
+  .help p{ font-size:15px; color:var(--slate); }
+  .help .sign{ font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:24px; color:var(--brown); margin-top:22px; }
+  .sub{ font-family:'Cormorant Garamond',Georgia,serif; font-size:26px; font-weight:600; margin:6px 0 2px; }
+  .tag{ font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:19px; color:var(--brown); margin:0 0 20px; }
+  .block{ padding:6px 0 30px; }
+  .block h2{ font-size:28px; line-height:1.2; margin:0 0 14px; }
+  .inc p{ margin-bottom:12px; }
+  .star{ color:var(--gold); margin-right:6px; }
+  ol.how{ padding-left:22px; margin:0 0 16px; } ol.how li{ font-size:16px; line-height:1.7; margin-bottom:8px; }
+  .wa{ background:var(--card); border-left:3px solid var(--gold); border-radius:12px; padding:22px 24px; margin:6px 0 34px; }
+  .wa h2{ font-size:25px; margin:0 0 10px; }
+  .wa ul{ padding-left:20px; margin:6px 0 18px; } .wa li{ font-size:15.5px; line-height:1.7; }
+  hr.soft{ border:0; height:1px; background:linear-gradient(90deg,transparent,var(--gold-line),transparent); margin:8px 0 30px; }
+  .closing{ font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:22px; line-height:1.45; color:var(--brown); }
+  .sig{ margin-top:20px; } .motto{ font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:19px; color:var(--brown); }
+  .ps{ margin-top:34px; background:var(--card); border:1px solid rgba(212,164,90,.55); border-left:3px solid var(--gold); border-radius:14px; padding:24px 26px; box-shadow:0 16px 34px -26px rgba(62,50,38,.5); }
+  .ps p{ font-size:17px; font-weight:500; margin-bottom:16px; }
+  footer{ text-align:center; font-size:13px; color:var(--slate); padding:22px; }
+
+  @media (max-width:520px){
+    .hero{ padding-top:52px; }
+    .step{ padding-left:56px; }
+  }
+
+  /* ── Mișcare discretă (25 dec): apariție la derulare, bifa care se desenează, ridicare la atingere, butonul care respiră ── */
+  .rv{ opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .rv.in{ opacity:1; transform:none; }
+  .btn{ transition:background .2s ease, transform .2s ease, box-shadow .2s ease; }
+  .btn:hover{ transform:translateY(-2px); }
+  @keyframes breathe{ 0%,100%{ box-shadow:0 10px 24px -12px rgba(67,44,37,.7), 0 0 0 0 rgba(212,164,90,0); }
+                      50%{ box-shadow:0 10px 24px -12px rgba(67,44,37,.7), 0 0 0 9px rgba(212,164,90,.28); } }
+  .breathe{ animation:breathe 3.6s ease-in-out infinite; }
+  .breathe:hover{ animation-play-state:paused; }
+  @keyframes draw{ to{ stroke-dashoffset:0; } }
+  @keyframes pop{ 0%{ transform:scale(.6); opacity:0; } 70%{ transform:scale(1.06); opacity:1; } 100%{ transform:scale(1); } }
+  .hero .check circle{ stroke-dasharray:183; stroke-dashoffset:183; animation:draw .9s ease .15s forwards; }
+  .hero .check path{ stroke-dasharray:40; stroke-dashoffset:40; animation:draw .5s ease .95s forwards; }
+  .hero .confirm, .hero h1, .hero .sub, .hero .tag, .hero .lede{ animation:pop .8s cubic-bezier(.2,.7,.2,1) both; }
+  .hero h1{ animation-delay:.1s; } .hero .sub{ animation-delay:.2s; } .hero .tag{ animation-delay:.25s; } .hero .lede{ animation-delay:.3s; }
+  .wa{ transition:transform .3s ease, box-shadow .3s ease; }
+  .wa:hover{ transform:translateY(-3px); box-shadow:0 20px 36px -26px rgba(62,50,38,.55); }
+  .btn-line{ transition:background .2s ease, transform .2s ease; } .btn-line:hover{ transform:translateY(-2px); }
+  @media (prefers-reduced-motion: reduce){
+    .rv{ opacity:1; transform:none; transition:none; }
+    .breathe, .hero .check circle, .hero .check path, .hero .confirm, .hero h1, .hero .sub, .hero .tag, .hero .lede{ animation:none !important; stroke-dashoffset:0 !important; }
+    .btn:hover, .card:hover, .vip:hover, .testimonial:hover{ transform:none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <svg class="check" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <circle cx="32" cy="32" r="29" stroke="#A8814F" stroke-width="1.5"/>
+      <path d="M20 33.5l8.5 8.5L45 24" stroke="#A8814F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <p class="confirm">Plata ta a fost înregistrată cu succes!</p>
+    <h1>Îți mulțumesc că ai ales varianta VIP!</h1>
+    <p class="sub">Cine aleg să devin?</p>
+    <p class="tag">Atelier experiențial despre bani, identitate și alegeri conștiente</p>
+    <p class="lede">Mă bucur că ai ales să îți oferi posibilitatea de a aprofunda această experiență, în ritmul tău, și de a reveni la practicile din atelier ori de câte ori simți nevoia.</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="block inc">
+      <h2>Ce include accesul tău VIP?</h2>
+      <p><span class="star">✦</span><strong>Caietul de lucru (Workbook):</strong> cu exerciții de reflecție și jurnalizare și construirea viziunii personale.</p>
+      <p><span class="star">✦</span><strong>Înregistrarea integrală a atelierului:</strong> pentru a putea relua tehnicile EFT, meditația de conectare cu Sinele tău Viitor și exercițiile de lucru cu identitatea ta viitoare.</p>
+    </section>
+
+    <section class="block">
+      <h2>Cum accesezi materialele?</h2>
+      <p>Poți accesa platforma mea de cursuri chiar acum.</p>
+      <ol class="how">
+        <li>Apasă pe butonul de mai jos.</li>
+        <li>Dacă ai deja un cont, autentifică-te cu datele tale de acces.</li>
+        <li>Dacă este prima dată când accesezi platforma, creează-ți un cont folosind <strong>aceeași adresă de e-mail pe care ai utilizat-o la efectuarea plății.</strong></li>
+        <li>În secțiunea „Cursurile mele” vei găsi atelierul „Cine aleg să devin?”.</li>
+      </ol>
+      <p>Înregistrarea va fi disponibilă pe platformă după desfășurarea atelierului live.</p>
+      <a class="btn breathe" href="https://docourse.ro/course/atelier-cine-aleg-sa-devin">Accesează platforma de cursuri</a>
+    </section>
+
+    <section class="wa">
+      <h2>Te aștept și în grupul de WhatsApp al atelierului!</h2>
+      <p>Pentru a avea toate informațiile la îndemână, te invit să te alături grupului „Bani și Bucurie”.</p>
+      <p style="margin-bottom:4px">Acolo voi posta:</p>
+      <ul>
+        <li>Link-ul de acces la întâlnirea live pe Zoom.</li>
+        <li>Informații utile pentru pregătirea atelierului.</li>
+        <li>Mesaje de reamintire înainte de eveniment.</li>
+        <li>Cele 5 zile gratuite de recalibrare și întrebările de jurnalizare din zilele de după atelier.</li>
+      </ul>
+      <a class="btn" href="https://chat.whatsapp.com/LcNup7Jr2cW6XK6wX0uIkB" target="_blank" rel="noopener">Intră în grupul de WhatsApp</a>
+    </section>
+
+    <hr class="soft">
+    <p class="closing">Îți doresc ca această experiență să fie începutul unei relații mai conștiente cu propriile dorințe, cu viitorul tău și cu femeia care alegi să devii.</p>
+    <p class="sig">Cu drag,<br><strong>Daniela Bostan</strong></p>
+    <p class="motto">Prosperă și dă mai departe.</p>
+
+    <div class="ps">
+      <p>P.S. Pentru că ai ales varianta VIP, poți beneficia și de o Sesiune de Explorare gratuită, de 45 de minute.</p>
+      <a class="btn" href="https://tidycal.com/danielabostan2020/sesiunea-de-explorare" target="_blank" rel="noopener">Programez Sesiunea de Explorare</a>
+    </div>
+
+  </div>
+</main>
+
+
+
+<footer>© Daniela Bostan, <a href="https://www.danielabostan.ro/">danielabostan.ro</a></footer>
+
+
+
+<script>
+  // Mișcare discretă: blocurile apar ușor când ajung în dreptul ochilor. Fără JavaScript sau cu animațiile reduse, totul e vizibil.
+  (function () {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+    var els = document.querySelectorAll('.block h2, .block > p, .block ol.how li, .block .btn, .wa, hr.soft, .closing, .sig, .motto, .ps');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach(function (el, i) {
+      el.classList.add('rv');
+      el.style.transitionDelay = ((i % 4) * 70) + 'ms';
+      io.observe(el);
+    });
+  })();
+</script>
+</body>
+</html>
