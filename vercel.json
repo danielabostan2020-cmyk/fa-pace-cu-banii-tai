@@ -14,6 +14,11 @@
   ],
   "redirects": [
     {
+      "source": "/bani-si-bucurie",
+      "destination": "https://chat.whatsapp.com/LcNup7Jr2cW6XK6wX0uIkB",
+      "permanent": false
+    },
+    {
       "source": "/membership",
       "destination": "/membership.html",
       "permanent": true
