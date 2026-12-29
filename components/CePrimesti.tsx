@@ -26,7 +26,7 @@ export default function CePrimesti() {
             oricând simți că ai nevoie de o recalibrare.
           </p>
           <p>
-            Suport în grupul WhatsApp dedicat și feedback pe exercițiile modulului curent. Nu
+            Suport pe grupul WhatsApp și feedback pe exercițiile modulului curent. Nu
             lucrezi în izolare cu ce iese la suprafață în proces.
           </p>
         </FadeIn>
